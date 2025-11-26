@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+#navbar{
+    background-color:rgb(3, 3, 38) !important;
+    position: sticky;
+    top:0;
+    left: 0;
+    z-index:100;
+    padding: .5rem 5rem;
+    box-shadow: 5px  5px 20px rgb(109, 108, 108);
+}
+
+#navbarSupportedContent a{
+    color:white;
+}
+  
+.navbar-brand{
+    color:rgb(14, 160, 14) ;
+    font-weight: 800;
+}
+    
+
+
+  
+
+
+.navbar-nav a:hover
+{
+    border-bottom:2px solid green;
+}
+
+section{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#home{
+    background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.4)), url(/image/background\ 4.webp);
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+
+
+}
+
+#home h1{
+    font-size: 60px;
+    color:rgb(241, 239, 239);
+    letter-spacing: 3px;
+    text-shadow: 0px 1px 0px #ccc,
+                0px 2px 0px #ccc,
+                0px 3px 0px #ccc,
+                0px 4px 0px #ccc,
+                0px 5px 0px #ccc,
+                0px 6px 0px #ccc,
+                0px 7px 0px #ccc;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;            
+}
+
+#home{
+    font-size: 18px;
+    color:white;
+}
+
+#home .input-group{
+    width:40%;
+    height:45px;
+}
+.signin
+{
+    background-color:rgb(6, 165, 6);
+    color: white;
+    box-shadow: 2px 4px 5px rgba(0,0,0,.3);
+}
+
+#about{
+    background:linear-gradient(rgb(88, 112, 108))
+}
+
+#about h1{
+    font-weight: 800;
+    font-size: 50px;
+    color:rgb(217, 210, 210);
+}
+
+#about img{
+    width:400px;
+    height:400px;
+}
+
+#about p{
+    color:rgb(198, 192, 192);
+}
+
+#product h1{
+    font-size: 50px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+#product img{
+    width:280px;
+    height:350px;
+}
+
+.card{
+    width: 300px;
+    height: 350px;
+    background-color: #beb9b9;
+    border:none;
+    box-shadow: 15px 20px 20px rgba(0,0,0,.3),
+            inset 4px 4px 10px white;   
+    border-radius: 20px; 
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 60px;
+    transition: 2s;
+    
+
+}
+
+#product{
+    background: #beb9b9;
+}
+ .card-body {
+    margin:0px;
+    padding: 10px;
+ } 
+ 
+ .card:hover{
+    box-shadow: inset 5px 5px 10px rgba(0,0,0,.3),
+            inset -4px -4px 10px white; 
+            transition: 2s;
+ }
+
+footer{
+    width:100%;
+    height:30px;
+    background-color:black;
+    text-align: center;
+    color:white;
+}
+
+#home p{
+    font-size: 20px;
+}
